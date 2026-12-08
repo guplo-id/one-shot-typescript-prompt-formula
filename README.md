@@ -12,7 +12,7 @@ A reusable prompt formula a developer pastes to an AI coding agent to ship a cle
 node main.ts
 ```
 
-The program writes the formula (728 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
+The program writes the formula (805 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
 
 ---
 
